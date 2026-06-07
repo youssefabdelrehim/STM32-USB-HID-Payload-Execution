@@ -1,0 +1,2 @@
+../Src/hid_driver.c:12:6:hid_send_key	24	static
+../Src/hid_driver.c:23:6:hid_type_string	24	static
